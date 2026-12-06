@@ -185,5 +185,3 @@ superstore-sales-dashboard/
 ## Note
 
 Global Superstore is a public sample dataset, used for learning and portfolio purposes.
-#   s u p e r s t o r e - s a l e s - d a s h b o a r d  
- 
